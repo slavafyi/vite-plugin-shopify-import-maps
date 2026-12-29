@@ -184,6 +184,13 @@ overrides:
 importers:
 
   .:
+    dependencies:
+      es-module-lexer:
+        specifier: ^2.3.1
+        version: 2.3.1
+      magic-string:
+        specifier: ^0.30.21
+        version: 0.30.21
     devDependencies:
       '@stylistic/eslint-plugin':
         specifier: ^5.10.0
@@ -194,9 +201,6 @@ importers:
       bumpp:
         specifier: ^11.1.0
         version: 11.1.0
-      es-module-lexer:
-        specifier: ^2.3.1
-        version: 2.3.1
       eslint:
         specifier: ^10.15.0
         version: 10.15.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -206,9 +210,6 @@ importers:
       eslint-config-love:
         specifier: ^158.0.0
         version: 158.0.0(eslint@10.15.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
-      magic-string:
-        specifier: ^0.30.21
-        version: 0.30.21
       tsup:
         specifier: ^8.5.1
         version: 8.5.1(jiti@2.7.0)(postcss@8.5.33)(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.0)

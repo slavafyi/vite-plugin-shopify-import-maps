@@ -48,6 +48,10 @@
     "clean": true
   },
   "types": "./dist/index.d.ts",
+  "dependencies": {
+    "es-module-lexer": "^2.3.1",
+    "magic-string": "^0.30.21"
+  },
   "peerDependencies": {
     "vite": "^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
   },
@@ -55,11 +59,9 @@
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/node": "^25.9.5",
     "bumpp": "^11.1.0",
-    "es-module-lexer": "^2.3.1",
     "eslint": "^10.15.0",
     "eslint-config-flat-gitignore": "^2.3.0",
     "eslint-config-love": "^158.0.0",
-    "magic-string": "^0.30.21",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
     "vite": "^8.3.8",

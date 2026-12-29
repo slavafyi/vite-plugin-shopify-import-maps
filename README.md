@@ -147,7 +147,7 @@ This option when set to `true`, generates `modulepreload` link tags below the im
 
 ## Troubleshooting
 
-If you have any problems or have suggestions, welcome to [issues](https://github.com/slavamak/vite-plugin-shopify-import-maps/issues).
+If you have any problems or have suggestions, welcome to [issues](https://github.com/slavafyi/vite-plugin-shopify-import-maps/issues).
 
 ### Importing asset files (e.g. fonts, images) does not use the version parameter from Shopify CDN
 

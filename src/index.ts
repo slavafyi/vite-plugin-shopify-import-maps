@@ -7,7 +7,7 @@ import bareModules from './bare-modules'
 /**
  * The Vite plugin enhances Shopify themes by adding support for import maps,
  * which can be used to control the resolution of module specifiers.
- * @see {@link https://github.com/slavamak/vite-plugin-shopify-import-maps GitHub}
+ * @see {@link https://github.com/slavafyi/vite-plugin-shopify-import-maps GitHub}
  */
 const vitePluginShopifyImportMaps = (userOptions?: Partial<PluginOptions>): Plugin[] => {
   const {

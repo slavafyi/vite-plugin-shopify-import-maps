@@ -24,7 +24,7 @@ interface TestChunk {
 }
 
 type RenderChunkHook = (code: string, chunk: TestChunk) => void
-type GenerateBundleHook = (options: { sourcemap: false }, bundle: Record<string, TestChunk>) => void
+type GenerateBundleHook = (options: { sourcemap: false }, bundle: Record<string, TestChunk>) => Promise<void>
 
 function plainViteConfig(
   plugins: ReturnType<typeof vitePluginShopifyImportMaps>,
@@ -125,7 +125,7 @@ describe('bare modules', () => {
     }
   })
 
-  test('rewrites no-substitution template-literal dynamic imports', () => {
+  test('rewrites no-substitution template-literal dynamic imports', async () => {
     const plugin = bareModulesPlugin({
       bareModules: { defaultGroup: 'chunks', groups: {} },
       modulePreload: false,
@@ -140,7 +140,7 @@ describe('bare modules', () => {
     }
 
     for (const chunk of Object.values(bundle)) renderChunk(chunk.code, chunk)
-    generateBundle({ sourcemap: false }, bundle)
+    await generateBundle({ sourcemap: false }, bundle)
 
     expect(bundle['entry.js'].code).toContain('import(`chunks/feature`)')
     expect(bundle['entry.js'].code).not.toContain('./feature.js')

@@ -1,7 +1,7 @@
 import type { Plugin, Rollup } from 'vite'
 import type { BareModules, PluginOptions } from './types'
 import path from 'node:path'
-import { parse } from 'es-module-lexer'
+import { init, parse } from 'es-module-lexer'
 import MagicString from 'magic-string'
 
 /**
@@ -61,7 +61,9 @@ export default function bareModules(options: PluginOptions): Plugin {
 
       moduleSpecifierMap.set(chunk.fileName, specifierKey)
     },
-    generateBundle(options, bundle) {
+    async generateBundle(options, bundle) {
+      await init
+
       Object.keys(bundle).forEach((fileName) => {
         const chunk = bundle[fileName]
 
